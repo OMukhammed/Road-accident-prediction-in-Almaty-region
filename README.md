@@ -47,7 +47,7 @@ The primary objective is to explore how historical accident characteristics, roa
 
 ## Dataset
 
-The repository includes the processed file `AlmatyDTP.csv` (14,977 rows, 12 columns), derived from a source file of 28,117 rows and 41 columns. The source file is not published.
+The repository includes the processed file `AlmatyDTP.csv` (14,977 rows, 12 columns), derived from a source file of 28,117 rows and 41 columns. The source file is almatytochki.xlsx.
 
 | Feature | Description |
 |---|---|
