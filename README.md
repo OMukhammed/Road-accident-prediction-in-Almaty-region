@@ -163,8 +163,8 @@ road-accident-prediction/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/road-accident-prediction.git
-cd road-accident-prediction
+git clone https://github.com/OMukhammed/Road-accident-prediction-in-Almaty-region.git
+cd Road-accident-prediction-in-Almaty-region
 ```
 
 **2. Install dependencies**
@@ -179,7 +179,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open `road_accident_analysis.ipynb` and run it from the **Supervised learning** section onwards. The earlier preprocessing cells require the unpublished source file.
+Open `Final_Project.ipynb` and run it from the **Supervised learning** section onwards. The earlier preprocessing cells require the unpublished source file.
 
 ## Limitations
 
